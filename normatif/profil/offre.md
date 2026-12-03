@@ -1,5 +1,5 @@
 # Offre
-
+[Définition provisoire, en attente de concertation]
 La proposition commerciale ou le droit d'accès associé à une représentation ou à
 une série. Correspond à `schema:Offer`.
 
