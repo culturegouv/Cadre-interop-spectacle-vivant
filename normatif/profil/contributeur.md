@@ -1,5 +1,6 @@
 # Contributeur
-[Définition provisoire, en attente de concertation]
+Ce niveau n'existe pas dans le cadre publié en juin 2026. Ce fichier est une proposition pour la version suivante. Rien ici n'est validé, aucune règle de validation ne porte sur ce niveau, et les exemples n'en emploient pas.
+
 
 Les personnes et entités qui participent à la création ou à la production d'un
 spectacle. Correspond à `schema:Person` ou `schema:Organization` selon le cas.
