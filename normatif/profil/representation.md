@@ -29,7 +29,7 @@ précis, devant un public.
 | Statut | Statut de l'événement | O | 1,1 | `eventStatus` |
 | Mode de présence | Sur place, en ligne, hybride | F | 0,1 | `eventAttendanceMode` |
 | Description | Description de l'événement | F | 0,1 | `description` |
-| Super-événement | Série dont fait partie la représentation | F | 0,N | `superEvent` |
+| Super-événement | Regroupement dont fait partie la représentation | F | 0,N | `superEvent` |
 
 ## L'esthétique, et pourquoi deux propriétés
 
