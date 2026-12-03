@@ -3,7 +3,7 @@
 Un ensemble d'événements liés par un cadre commun, qu'il s'agisse ou non du même
 spectacle. Correspond à `schema:EventSeries`.
 
-Exemples, un festival, un cycle de programmation, une saison, une soirée
+Exemples, un festival, un cycle de programmation, une série, une saison, une soirée
 thématique, une tournée.
 
 ## Propriétés
@@ -11,9 +11,9 @@ thématique, une tournée.
 | Propriété | Description | Obligation | Cardinalité | schema.org |
 | --- | --- | --- | --- | --- |
 | Identifiant | Identifiant pérenne de la ressource | O | 1,1 | `@id` |
-| Nom | Nom de la série | O | 1,1 | `name` |
-| Date de début | Début de la série | O | 1,1 | `startDate` |
-| Date de fin | Fin de la série | F | 0,1 | `endDate` |
+| Nom | Nom du regroupement | O | 1,1 | `name` |
+| Date de début | Début du regroupement | O | 1,1 | `startDate` |
+| Date de fin | Fin du regroupement | F | 0,1 | `endDate` |
 | Lieu | Lieu, lorsque la série se tient en un lieu unique | F | 0,1 | `location` |
 | Spectacle | Œuvre ou œuvres scéniques présentées | F | 0,N | `workPerformed` |
 | Esthétique, identifiant | Renvoi vers le référentiel des esthétiques | F | 0,N | `additionalType` |
