@@ -1,4 +1,5 @@
 # Contributeur
+[Définition provisoire, en attente de concertation]
 
 Les personnes et entités qui participent à la création ou à la production d'un
 spectacle. Correspond à `schema:Person` ou `schema:Organization` selon le cas.
