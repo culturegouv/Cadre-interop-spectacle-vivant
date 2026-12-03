@@ -67,41 +67,6 @@ exemples renvoient vers des URI de substitution. Le changement d'URI lors de la
 publication du référentiel ne modifiera ni le modèle ni les règles de
 validation.
 
-## Écarts par rapport au document publié en juin 2026
-
-### L'identifiant devient obligatoire
-
-Les exemples du document en emploient partout, y compris des URI et des ISNI,
-mais aucun identifiant ne figure dans les tableaux de propriétés minimales.
-Sans identifiant exigé, aucune réconciliation entre systèmes n'est possible.
-
-Le choix du mécanisme d'identification est en cours d'instruction et ne sera
-pas tranché par ce fichier.
-
-### Le statut devient obligatoire
-
-Facultatif, il ne sera pas renseigné. Une annulation ou un report ne se
-propagera donc jamais jusqu'aux réutilisateurs, qui continueront d'afficher une
-représentation annulée.
-
-### Le spectacle passe de 0,N à 0,1
-
-Une représentation est l'exécution d'un spectacle, au singulier. La cardinalité
-0,N posait une ambiguïté que rien ne venait lever.
-
-Deux situations étaient confondues.
-
-Un spectacle composé de plusieurs œuvres, un récital qui enchaîne des pièces de
-compositeurs différents par exemple, est un seul spectacle. La composition se
-décrit au niveau du spectacle, pas au niveau de la représentation.
-
-Plusieurs spectacles présentés dans une même soirée sont plusieurs
-représentations, réunies par un regroupement. C'est exactement ce que décrit
-l'exemple `05-journee-composite.jsonld`.
-
-La cardinalité 0,N permettait de décrire la seconde situation comme si c'était
-la première, ce qui produit deux fichiers incomparables pour une même réalité.
-L'exemple `invalides/04-representation-deux-spectacles.jsonld` teste le rejet.
 
 ### L'esthétique est ajoutée
 
