@@ -25,7 +25,7 @@ thématique, une tournée.
 | Statut | Statut de la série | O | 1,1 | `eventStatus` |
 | Description | Description de la série | F | 0,1 | `description` |
 | Sous-événement | Représentations rattachées | F | 0,N | `subEvent` |
-| Super-événement | Série englobante | F | 0,N | `superEvent` |
+| Super-événement | Regroupement englobant | F | 0,N | `superEvent` |
 
 ## Le spectacle reste en 0,N sur la série
 
