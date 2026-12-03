@@ -1,5 +1,5 @@
 # Lieu
-
+[Définition provisoire, en attente de concertation]
 L'espace physique où se tient une représentation. Correspond à `schema:Place`.
 
 C'est l'endroit communiqué au public pour qu'il sache où se rendre. Un lieu peut
